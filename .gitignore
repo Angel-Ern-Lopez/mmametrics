@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# Secrets
+.env
+
+# Scraped data (never committed)
+cache/
+
+# Node (for later)
+node_modules/
+.next/
